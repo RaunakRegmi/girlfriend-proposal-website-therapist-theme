@@ -1,0 +1,12 @@
+Drop six photos here, named exactly:
+
+    photo-1.jpg   -> Milestone 1
+    photo-2.jpg   -> Milestone 2
+    photo-3.jpg   -> Milestone 3
+    photo-4.jpg   -> Milestone 4
+    photo-5.jpg   -> Attached evidence #1
+    photo-6.jpg   -> Attached evidence #2
+
+Tip: portrait or square photos look best. Keep each under ~500 KB for fast
+loading on mobile data (export at ~1200px on the long edge, 80% JPEG quality).
+Want different names or more photos? Edit src/config/keepsakeConfig.ts.

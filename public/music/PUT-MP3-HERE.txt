@@ -1,0 +1,6 @@
+Drop the song file here, named exactly:
+
+    our-song.mp3
+
+(Full path: public/music/our-song.mp3)
+The player shows a friendly "track not added yet" state until it exists.
